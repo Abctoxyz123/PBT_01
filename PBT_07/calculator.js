@@ -39,6 +39,3 @@ function calculate(num1,operator,num2){
 // console.log(calculate(10, "^", 5));    // → "Lỗi: Operator '^' không hợp lệ"
 // console.log(calculate("abc", "+", 5)); // → "Lỗi: Input không phải số"
 console.log(calculate(2, "**", 10));   // → 1024
-// console.log(Number.isNaN("à"))
-// console.log(Number.isNaN("1"))
-// console.log(Number.isNaN(1))
