@@ -47,10 +47,6 @@ function customFizzBuzz(n, rules) {
 }
 
 
-// ===============================
-// Test
-// ===============================
-
 customFizzBuzz(30, [
   { divisor: 3, word: "Fizz" },
   { divisor: 5, word: "Buzz" },
