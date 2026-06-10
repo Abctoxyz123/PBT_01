@@ -148,4 +148,32 @@ const reversedNums = [...nums].reverse();
 
 ```
 
-### Câu A4
+### CâuA4
+
+```javascript
+const product = {
+  name: "iPhone 16",
+  price: 25990000,
+  specs: { ram: 8, storage: 256, color: "Titan" },
+};
+
+// Destructuring
+const {
+  name,
+  price,
+  specs: { ram, color },
+} = product;
+console.log(name, price, ram, color); // iPhone 16 25990000 8 Titan
+console.log(specs); // ReferenceError: specs is not defined .Vì destructuring không tạo ra biến specs, nó chỉ tạo ra biến name, price, ram, color
+
+// Spread
+const updated = { ...product, price: 23990000, sale: true };
+console.log(updated.price); // 23990000
+console.log(updated.sale); // true
+console.log(product.price); // 25990000  (gốc không đổi)
+
+// Spread gotcha
+const copy = { ...product };
+copy.specs.ram = 16;
+console.log(product.specs.ram); // 16 vì spread là shallow copy. nó không copy được object con nên vẫn dùng chung với product (copy.specs === product.specs là true)nên khi sửa copy.specs.ram =16 nó cũng sửa product.specs.ram =16
+```
